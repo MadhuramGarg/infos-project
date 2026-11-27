@@ -1,1 +1,1 @@
-# infos-project
+# infos-sample
